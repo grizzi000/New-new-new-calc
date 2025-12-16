@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Calc</title>
+</head>
+<body>
+    
+    <div class="calculator">
+        <div id="screen" class="screen">
+
+        </div>
+
+        <div class="keys" role="group" aria-label="Кнопки калькулятора">
+            <!-- row 1 -->
+            <button id="ac" class="btn btn-ac" data-action="all-clear">AC</button>
+            <button id="del" class="btn btn-del" data-action="delete">DEL</button>
+            <button id="percent" class="btn btn-op" data-action="%">%</button>
+            <button id="divi" class="btn btn-op" data-action="/">÷</button>
+            <!-- row 2 -->
+            <button id="btn-seven" class="btn "  data-value="7">7</button>
+            <button id="btn-eight" class="btn" data-value="8">8</button>
+            <button id="btn-nine" class="btn" data-value="9">9</button>
+            <button id="mul" class="btn btn-op" data-action="*">*</button>
+            <!-- row 3 -->
+            <button id="btn-four" class="btn" data-value="4">4</button>
+            <button id="btn-five" class="btn" data-value="5">5</button>
+            <button id="btn-six" class="btn " data-value="6">6</button>
+            <button id="minus" class="btn btn-op" data-action="-">-</button>
+            <!-- row 4 -->
+            <button id="btn-one" class="btn " data-value="1">1</button>
+            <button id="btn-two" class="btn" data-value="2">2</button>
+            <button id="btn-three" class="btn" data-value="3">3</button>
+            <button id="plus" class="btn btn-op" data-action="+">+</button>
+            <!-- row 5 -->
+            <button id="plmi" class="btn btn-plusminus" data-action="-+">±</button>
+            <button id="btn-porwc" class="btn " data-value="0">0</button>
+            <button id="btn-dot" class="btn" data-value=".">.</button>
+            <button id="eq" class="btn btn-eq" data-action="=">=</button>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
